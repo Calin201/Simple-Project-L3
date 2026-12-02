@@ -260,3 +260,13 @@ footer {
 		grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
 	}
 }
+
+#Despre{
+	background-color: #909074;
+	padding: 20px;
+	margin: 10px;
+	border-radius: 10px;
+}
+#Despre h2{
+	color:#333
+}
