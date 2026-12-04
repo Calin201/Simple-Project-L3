@@ -1,30 +1,56 @@
-# Simple Webpage
 
-A clean and modern HTML/CSS webpage with a responsive design.
+## ✨ Despre proiect
 
-## Features
+Proiect realizat în cadrul **Laboratorului INa**. Pagina mă prezintă pe scurt (student **FIESC**) și trimite vizitatorul către site-ul meu personal, **[radasanuf.com](https://radasanuf.com)**.
 
-- Responsive navigation header
-- Three main sections (Home, About, Contact)
-- Fixed footer
-- Modern styling with hover effects
-- Clean typography and layout
+## 🎨 Ce conține pagina
 
-## Files
+| Secțiune | Descriere |
+|---|---|
+| **Header** | Bară de navigare fixă, cu efect de sticlă (blur) |
+| **Hero** | Salut + **butonul mare** către radasanuf.com — elementul principal al paginii |
+| **Despre mine** | Card cu informații: facultate și site personal |
+| **Footer** | Copyright și link către site |
 
-- `index.html` - Main HTML structure
-- `styles.css` - Stylesheet with all the styling
+## 🚀 Funcționalități
 
-## How to Use
+- 🔘 **Buton principal uriaș** cu gradient animat, glow pulsant și săgeată care se rotește la hover
+- 🌙 **Temă dark** cu gradiente mov–cyan
+- 📱 **Responsive** — arată bine pe desktop, tabletă și telefon
+- ♿ **Accesibil** — focus vizibil la tastatură și respectă `prefers-reduced-motion`
+- ⚡ **Fără JavaScript și fără framework-uri** — doar HTML + CSS
 
-1. Open `index.html` in your web browser
-2. Navigate between sections using the header links
+## 📁 Structura proiectului
 
-## Technologies
+```
+Simple-Project-L3/
+├── index.html   # Structura paginii
+├── styles.css   # Tot stilul (variabile CSS, animații, responsive)
+├── poezie.txt
+└── README.md
+```
 
-- HTML5
-- CSS3
+## 🛠️ Cum rulezi proiectul
+
+```bash
+git clone https://github.com/radasanuflorin/Simple-Project-L3.git
+cd Simple-Project-L3
+```
+
+Apoi deschide `index.html` în browser — nu e nevoie de instalări.
+
+## 🌿 Branch-uri
+
+| Branch | Conținut |
+|---|---|
+| `main` | Versiunea finală a paginii |
+| `feature/sectiune-despre` | Secțiunea „Despre mine” și redesign-ul |
+| `feature/assistive-intelligence` | Exercițiu: galerie foto cu CSS Grid (3 coloane → 1 coloană sub 600px) |
 
 ---
 
-© 2025 My Simple Webpage
+<div align="center">
+
+Făcut de **Florin Radasanu** · 🔗 [radasanuf.com](https://radasanuf.com)
+
+</div>
