@@ -305,22 +305,107 @@ a.about-value:hover {
 	text-decoration: underline;
 }
 
-/* ========== Footer ========== */
-footer {
+/* ========== Weather applications ========== */
+.weather-container {
+	margin-bottom: 1.5rem;
+}
+
+.weather-container > h2 {
 	text-align: center;
-	padding: 1.5rem 1rem;
-	color: var(--muted);
-	font-size: 0.9rem;
-	border-top: 1px solid var(--border);
+	margin-bottom: 1.5rem;
 }
 
-footer a {
+.weather-app-box {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 1.5rem;
+	margin-bottom: 1.5rem;
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+}
+
+.weather-app-box h3 {
+	margin-bottom: 1rem;
+}
+
+.input-group {
+	display: flex;
+	gap: 0.75rem;
+}
+
+.input-group input {
+	flex: 1;
+	min-width: 0;
+	padding: 0.75rem 1rem;
+	border-radius: 10px;
+	border: 1px solid var(--border);
+	background: rgba(255, 255, 255, 0.06);
+	color: var(--text);
+	font: inherit;
+}
+
+.input-group input:focus {
+	outline: 2px solid var(--accent-2);
+	outline-offset: 2px;
+}
+
+.input-group button {
+	border: 0;
+	border-radius: 10px;
+	padding: 0.75rem 1rem;
+	background: var(--gradient);
+	color: #fff;
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.result-box {
+	margin-top: 1rem;
+}
+
+.weather-data {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 0.75rem;
+}
+
+.weather-data p,
+.forecast-day,
+.hourly-item {
+	padding: 0.9rem;
+	border-radius: 10px;
+	background: rgba(255, 255, 255, 0.04);
+	border: 1px solid var(--border);
+}
+
+.forecast-location {
+	text-align: center;
+	margin-bottom: 1rem;
+}
+
+.forecast-grid,
+.hourly-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+	gap: 0.75rem;
+}
+
+.forecast-day,
+.hourly-item {
+	text-align: center;
+}
+
+.loading {
+	text-align: center;
 	color: var(--accent-2);
-	font-weight: 600;
 }
 
-footer a:hover {
-	text-decoration: underline;
+.error {
+	text-align: center;
+	color: #ff9aa8;
+	padding: 0.8rem;
 }
 
 /* ========== Animatii ========== */
