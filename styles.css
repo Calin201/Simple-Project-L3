@@ -260,3 +260,14 @@ footer {
 		grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
 	}
 }
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.buttons button {
+    background-color: orange;
+    color: white;
+    border: none;
+}
