@@ -1,30 +1,19 @@
-# Simple Webpage
+# Proiect Lab 4
 
-A clean and modern HTML/CSS webpage with a responsive design.
+## Descriere
+Acest proiect a fost realizat în cadrul laboratorului 4 și reprezintă o pagină web interactivă.
 
-## Features
+## Tehnologii utilizate
+- HTML – pentru structura paginii
+- CSS – pentru design și stilizare
+- JavaScript – pentru funcționalități interactive
 
-- Responsive navigation header
-- Three main sections (Home, About, Contact)
-- Fixed footer
-- Modern styling with hover effects
-- Clean typography and layout
+## Funcționalități
+- Butonul „Descoperă mai mult”
+- Butonul „Schimbă fundalul”
+- Butonul „Salută-mă”
+- Imagine decorativă
+- Butoane colorate în oranj
 
-## Files
-
-- `index.html` - Main HTML structure
-- `styles.css` - Stylesheet with all the styling
-
-## How to Use
-
-1. Open `index.html` in your web browser
-2. Navigate between sections using the header links
-
-## Technologies
-
-- HTML5
-- CSS3
-
----
-
-© 2025 My Simple Webpage
+## Autor
+Proiect realizat pentru laboratorul 4.
