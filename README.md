@@ -16,6 +16,6 @@ Acest proiect a fost realizat în cadrul laboratorului 4 și reprezintă o pagin
 - Butoane colorate în oranj
 
 ## Autor
-Oleinic Nicolae Student
+Oleinic Nicolae- Student-
 Linkul catre site- file:///C:/Users/Nicolae/Desktop/My-Project-L3/index.html
 Proiect realizat pentru laboratorul 4.
