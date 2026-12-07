@@ -1,222 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laboratorul 4-DOM</title>
-    <link rel="stylesheet" href="styles.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(
-        135deg,
-        #f8edff,
-        #eaf5ff,
-        #fff0f5
-    );
-    color: #39334f;
-    min-height: 100vh;
-}
-
-.container {
-    max-width: 1150px;
-    margin: auto;
-    padding: 70px 30px;
-}
-
-.hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-    background: rgba(255,255,255,0.75);
-    padding: 55px;
-    border-radius: 30px;
-    box-shadow: 0 15px 45px rgba(100,80,150,0.10);
-}
-
-.hero-text {
-    flex: 1;
-}
-
-.tag {
-    color: #9673c9;
-    letter-spacing: 4px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-
-h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 48px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    line-height: 1.3;
-    margin: 25px 0;
-    color: #ffffff;
-    background-color: #8B0000;
-    padding: 20px;
-    border-radius: 12px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
-}
-
-
-.hero-text p {
-    font-size: 18px;
-    line-height: 1.8;
-    color: #77718b;
-}
-
-button {
-    margin-top: 30px;
-    padding: 15px 28px;
-    border: none;
-    border-radius: 30px;
-    background: #b69adf;
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #9673c9;
-}
-
-.hero-image {
-    flex: 1;
-}
-
-.hero-image img {
-    width: 100%;
-    border-radius: 25px;
-    display: block;
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
-}
-
-.hero-image img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 15px 35px rgba(80, 40, 100, 0.3);
-}
-
-.bottom-text {
-    text-align: center;
-    padding: 55px 10px;
-}
-
-.bottom-text h2 {
-    color: #8067a8;
-    margin-bottom: 15px;
-}
-
-.bottom-text p {
-    color: #89839b;
-}
-
-@media (max-width: 750px) {
-    .hero {
-        flex-direction: column;
-        padding: 30px;
-    }
-
-    h1 {
-        font-size: 34px;
-    }
-}
-body {
-    font-family: 'Poppins', sans-serif;
-}
-
-.hero-text p {
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 1.9;
-    letter-spacing: 0.4px;
-}
-
-.bottom-text h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    font-weight: 700;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gusturi Alese - rețete culinare pentru toate gusturile.">
+  <title>Gusturi-Alese</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Page</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header class="header">
+  <div class="container header-content">
+    <h1>🍽️ Gusturi Alese</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Acasă</a></li>
+        <li><a href="#recipes">Rețete</a></li>
+        <li><a href="#categories">Categorii</a></li>
+        <li><a href="#about">Despre noi</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-    <main>
-        <section id="home">
-            <h2>Home</h2>
-            <p>This is a simple webpage created with HTML and CSS.</p>
-        </section>
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="subtitle">Bucură-te de fiecare gust!</span>
+      <h2>Descoperă plăcerea de a găti</h2>
+      <p>Rețete delicioase, ingrediente simple și inspirație pentru fiecare masă. Descoperă preparate pentru toate gusturile!</p>
+      <a href="#recipes" class="btn">Descoperă rețetele</a>
+    </div>
+  </section>
 
-        <section id="about">
-            <h2>About</h2>
-            <p>Learn more about what we do.</p>
-        </section>
+  <section id="categories" class="section container">
+    <h2>Categorii culinare</h2>
+    <p class="section-description">Alege categoria preferată și descoperă rețete noi.</p>
+    <div class="categories">
+      <a href="#recipes" class="category-card" data-category-link="mic-dejun">🍳 Mic dejun</a>
+      <a href="#recipes" class="category-card" data-category-link="pranz">🍝 Prânz</a>
+      <a href="#recipes" class="category-card" data-category-link="desert">🍰 Deserturi</a>
+      <a href="#recipes" class="category-card" data-category-link="cina">🥗 Cină</a>
+    </div>
+  </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Get in touch with us!</p>
-        </section>
-    </main>
+  <section id="recipes" class="section recipes-section">
+    <div class="container">
+      <h2>Rețetele noastre</h2>
+      <p class="section-description">Inspiră-te din preparatele noastre și încearcă ceva nou în fiecare zi!</p>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Caută o rețetă..." aria-label="Caută o rețetă">
+        <select id="categoryFilter" aria-label="Filtrează după categorie">
+          <option value="toate">Toate categoriile</option>
+          <option value="mic-dejun">Mic dejun</option>
+          <option value="pranz">Prânz</option>
+          <option value="desert">Desert</option>
+          <option value="cina">Cină</option>
+        </select>
+      </div>
 
-    <footer>
-        <p>&copy; 2025 My Simple Webpage. All rights reserved.</p>
-    </footer>
+      <div class="recipe-grid" id="recipeGrid">
+        <article class="recipe-card" data-category="pranz">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800" alt="Paste cu roșii și busuioc">
+          <div class="recipe-content">
+            <span class="tag">Prânz</span><h3>Paste cu roșii și busuioc</h3>
+            <p>Un preparat italian delicios, cu roșii proaspete, busuioc și parmezan.</p>
+            <p class="time">⏱️ 25 minute</p><h4>Ingrediente:</h4>
+            <ul><li>250 g paste</li><li>200 g roșii</li><li>Busuioc proaspăt</li><li>Parmezan</li><li>Ulei de măsline</li></ul>
+          </div>
+        </article>
 
-<main class="container">
-    <section class="hero">
-        <div class="hero-text">
-            <span class="tag">CREATIVE SPACE</span>
+        <article class="recipe-card" data-category="mic-dejun">
+          <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800" alt="Clătite cu fructe">
+          <div class="recipe-content">
+            <span class="tag">Mic dejun</span><h3>Clătite cu fructe</h3>
+            <p>Clătite pufoase servite cu fructe proaspete și miere.</p>
+            <p class="time">⏱️ 20 minute</p><h4>Ingrediente:</h4>
+            <ul><li>2 ouă</li><li>200 ml lapte</li><li>150 g făină</li><li>Fructe proaspete</li><li>Miere</li></ul>
+          </div>
+        </article>
 
-            <h1>Explorează creativitatea</h1>
+        <article class="recipe-card" data-category="desert">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="Tort de ciocolată">
+          <div class="recipe-content">
+            <span class="tag">Desert</span><h3>Tort de ciocolată</h3>
+            <p>Un desert cremos și aromat, ideal pentru iubitorii de ciocolată.</p>
+            <p class="time">⏱️ 50 minute</p><h4>Ingrediente:</h4>
+            <ul><li>200 g ciocolată</li><li>150 g unt</li><li>3 ouă</li><li>150 g zahăr</li><li>100 g făină</li></ul>
+          </div>
+        </article>
 
-            <p>
-                Un spațiu dedicat ideilor frumoase,
-                inspirației și descoperirii.
-            </p>
+        <article class="recipe-card" data-category="cina">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800" alt="Salată mediteraneană">
+          <div class="recipe-content">
+            <span class="tag">Cină</span><h3>Salată mediteraneană</h3>
+            <p>O salată sănătoasă cu legume proaspete, brânză feta și măsline.</p>
+            <p class="time">⏱️ 15 minute</p><h4>Ingrediente:</h4>
+            <ul><li>Roșii</li><li>Castraveți</li><li>Brânză feta</li><li>Măsline</li><li>Ulei de măsline</li></ul>
+          </div>
+        </article>
 
-            <div class="buttons">
-    <button onclick="changeMessage()">Descoperă mai mult</button>
-    <button onclick="changeBackground()">Schimbă fundalul</button>
-    <button onclick="alert('Bine ai venit!')">Salută-mă</button>
-</div>
-        </div>
+        <article class="recipe-card" data-category="pranz">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Supă de legume">
+          <div class="recipe-content">
+            <span class="tag">Prânz</span><h3>Supă de legume</h3>
+            <p>O supă gustoasă și hrănitoare, perfectă pentru un prânz echilibrat.</p>
+            <p class="time">⏱️ 40 minute</p><h4>Ingrediente:</h4>
+            <ul><li>2 morcovi</li><li>2 cartofi</li><li>1 ceapă</li><li>Ardei gras</li><li>Pătrunjel</li></ul>
+          </div>
+        </article>
 
-        <div class="hero-image">
-            <img
-                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&auto=format&fit=crop&q=80"
-                alt="Artă abstractă în culori pastelate"
-            >
-        </div>
-    </section>
+        <article class="recipe-card" data-category="mic-dejun">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Bol cu fructe și iaurt">
+          <div class="recipe-content">
+            <span class="tag">Mic dejun</span><h3>Bol cu fructe și iaurt</h3>
+            <p>Un mic dejun rapid și sănătos, bogat în vitamine și energie.</p>
+            <p class="time">⏱️ 10 minute</p><h4>Ingrediente:</h4>
+            <ul><li>200 g iaurt</li><li>Banane</li><li>Căpșuni</li><li>Fulgi de ovăz</li><li>Miere</li></ul>
+          </div>
+        </article>
+      </div>
+      <p id="noResults" hidden>Nu am găsit rețete pentru căutarea ta.</p>
+    </div>
+  </section>
 
-    <section class="bottom-text">
-        <h2>Imaginează. Creează. Descoperă.</h2>
-        <p>Laboratorul 4 – JavaScript și dezvoltare web dinamică</p>
-    </section>
+  <section id="about" class="section container about-section">
+    <h2>Despre Gusturi Alese</h2>
+    <p>Gusturi Alese este un website  elaborat in calitate de proiect la Disciplina Informatica Aplicata.</p>
+    <p>Aici găsești idei pentru micul dejun, prânz, cină și deserturi. Fiecare rețetă conține o descriere, ingredientele necesare și timpul aproximativ de preparare.</p>
+    <p>Scopul nostru este să aducem inspirație în bucătăria fiecăruia și să transformăm gătitul într-o experiență plăcută.</p>
+  </section>
 </main>
 
-    <script src="script.js"></script>
+<footer class="footer">
+  <div class="footer-content">
+    <h2>Gusturi Alese</h2>
+    <p>Gătește cu pasiune. Bucură-te de fiecare gust!</p>
+    <div class="footer-logo">
+      <p>Emblema ANPC:</p>
+      <img src="imagini/emblema-anpc.png" alt="Emblema ANPC">
+    </div>
+    <p class="copyright">© 2026 Gusturi Alese. Toate drepturile rezervate.</p>
+    <p class="disclaimer">Proiect independent, fără afiliere oficială cu ANPC.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
