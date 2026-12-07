@@ -1,30 +1,22 @@
-# Simple Webpage
+# Proiect Lab 4
 
-A clean and modern HTML/CSS webpage with a responsive design.
+## Descriere
+Acest proiect reprezintă un website comod pentru identificarea rapidă a unei retețe pentru mic dejun,prânz sau cină.
 
-## Features
+## Tehnologii utilizate
+- HTML – pentru structura paginii
+- CSS – pentru design și stilizare
+- JavaScript – pentru funcționalități interactive
+- Chat GPT pentru scriere de cod si explicare.
 
-- Responsive navigation header
-- Three main sections (Home, About, Contact)
-- Fixed footer
-- Modern styling with hover effects
-- Clean typography and layout
+## Funcționalități
+- Meniu cu butoane Acasă,Rețete,Categorii,Despre noi.
+- Imagini ce se măresc la apropiere
+- Bară de navigare.
+- Imagini decorative
+- Butonul ”Descoperă rețetele”
 
-## Files
-
-- `index.html` - Main HTML structure
-- `styles.css` - Stylesheet with all the styling
-
-## How to Use
-
-1. Open `index.html` in your web browser
-2. Navigate between sections using the header links
-
-## Technologies
-
-- HTML5
-- CSS3
-
----
-
-© 2025 My Simple Webpage
+## Autor
+Oleinic Nicolae- Student-3111b Calculatoare
+Linkul catre site- file:///C:/Users/Nicolae/Desktop/Gusturi-Alese/index.html
+Proiect realizat pentru laboratorul 4.
