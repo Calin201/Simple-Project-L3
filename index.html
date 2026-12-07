@@ -28,8 +28,7 @@
             <div class="weather-app-box">
             <h3>📍 Current Weather</h3>
             <div class="input-group">
-            <input type="text" id="city-current" placeholder="City name (e.g.,
-            Bucharest, London)" value="Bucharest">
+            <input type="text" id="city-current" placeholder="City name (e.g., Bucharest, London)" value="Bucharest">
             <button onclick="getCurrentWeather()">Get Weather
             
 </button>
@@ -39,8 +38,7 @@
             <div class="weather-app-box">
             <h3>📅 7-Day Forecast</h3>
             <div class="input-group">
-            <input type="text" id="city-forecast" placeholder="City name (e.g.,
-            Bucharest, London)" value="Bucharest">
+            <input type="text" id="city-forecast" placeholder="City name (e.g., Bucharest, London)" value="Bucharest">
             <button onclick="getWeekForecast()">Get Forecast</button>
             </div>
             <div id="forecast-result" class="result-box"></div>
@@ -48,8 +46,7 @@
             <div class="weather-app-box">
             <h3>🌡 Hourly Temperature (Next 24h)</h3>
             <div class="input-group">
-            <input type="text" id="city-hourly" placeholder="City name (e.g.,
-            Bucharest, London)" value="Bucharest">
+            <input type="text" id="city-hourly" placeholder="City name (e.g., Bucharest, London)" value="Bucharest">
             <button onclick="getHourlyTemperature()">Get Hourly Data</button>
             </div>
             <div id="hourly-result" class="result-box"></div>
@@ -57,8 +54,7 @@
             <div class="weather-app-box">
             <h3>💨 Air Quality Index</h3>
             <div class="input-group">
-            <input type="text" id="city-air" placeholder="City name (e.g., Bucharest,
-            London)" value="Bucharest">
+            <input type="text" id="city-air" placeholder="City name (e.g., Bucharest, London)" value="Bucharest">
             <button onclick="getAirQuality()">Check Air Quality</button>
             </div>
             <div id="air-quality-result" class="result-box"></div>
@@ -83,17 +79,14 @@
             const weatherCodes = {
 0: '☀ Clear sky', 1: '🌤 Mainly clear', 2: '⛅ Partly cloudy', 3:
 '☁ Overcast',
-45: '🌫 Foggy', 48: '🌫 Depositing rime fog', 51: '🌦 Light
-drizzle',
-53: '🌦 Moderate drizzle', 55: '🌦 Dense drizzle', 61: '🌧 Slight
-rain',
+45: '🌫 Foggy', 48: '🌫 Depositing rime fog', 51: '🌦 Light drizzle',
+53: '🌦 Moderate drizzle', 55: '🌦 Dense drizzle', 61: '🌧 Slight rain',
 63: '🌧 Moderate rain', 65: '🌧 Heavy rain', 71: '🌨 Slight snow',
 73: '🌨 Moderate snow', 75: '🌨 Heavy snow', 77: '❄ Snow grains',
 80: '🌦 Slight rain showers', 81: '🌦 Moderate rain showers',
 82: '🌦 Violent rain showers', 85: '🌨 Slight snow showers',
 86: '🌨 Heavy snow showers', 95: '⛈ Thunderstorm',
-96: '⛈ Thunderstorm with slight hail', 99: '⛈ Thunderstorm with
-heavy hail'
+96: '⛈ Thunderstorm with slight hail', 99: '⛈ Thunderstorm with heavy hail'
 };
 async function getCurrentWeather() {
 // 1. Găsește elementele din DOM
@@ -135,10 +128,7 @@ ${error.message}</p>`;
 }
 }
 
-const response = await fetch(`https://geocoding-api.open-
-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1&language=en&form
-
-at=json`);
+const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1&language=en&format=json`);
 const data = await response.json();
 if (!data.results || data.results.length === 0) {
 throw new Error('City not found. Please check the spelling.');
@@ -158,25 +148,17 @@ resultDiv.innerHTML = '<p class="loading">Loading...</p>';
 try {
 const location = await getCoordinates(cityName);
 
-const response = await fetch(`https://api.open-
-meteo.com/v1/forecast?latitude=${location.lat}&longitude=${location.lon}&daily=te
-
-mperature_2m_max,temperature_2m_min,precipitation_sum,weathercode&timezone=auto`)
-;
+const response = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${location.lat}&longitude=${location.lon}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weathercode&timezone=auto`);
 const data = await response.json();
-let forecastHTML = `<p style="text-align: center; margin-bottom:
-1rem;"><strong>📍 ${location.name}, ${location.country}</strong></p>`;
+let forecastHTML = `<p style="text-align: center; margin-bottom:1rem;"><strong>📍 ${location.name}, ${location.country}</strong></p>`;
 forecastHTML += '<div class="forecast-grid">';
 for (let i = 0; i < 7; i++) {
 const date = new Date(data.daily.time[i]);
-const dayName = date.toLocaleDateString('en-US', { weekday:
-'short' });
-forecastHTML += `
-<div class="forecast-day">
+const dayName = date.toLocaleDateString('en-US', { weekday:'short' });
+forecastHTML += `<div class="forecast-day">
 <p><strong>${dayName}</strong></p>
 <p>${date.toLocaleDateString()}</p>
-<p>🌡 ${data.daily.temperature_2m_max[i]}°C /
-${data.daily.temperature_2m_min[i]}°C</p>
+<p>🌡 ${data.daily.temperature_2m_max[i]}°C /${data.daily.temperature_2m_min[i]}°C</p>
 <p>💧 ${data.daily.precipitation_sum[i]} mm</p>
 </div>
 `;
@@ -195,13 +177,9 @@ resultDiv.innerHTML = '<p class="loading">Loading...</p>';
 try {
 const location = await getCoordinates(cityName);
 
-const response = await fetch(`https://api.open-
-meteo.com/v1/forecast?latitude=${location.lat}&longitude=${location.lon}&hourly=t
-
-emperature_2m,relative_humidity_2m,precipitation&timezone=auto&forecast_days=1`);
+const response = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${location.lat}&longitude=${location.lon}&hourly=temperature_2m,relative_humidity_2m,precipitation&timezone=auto&forecast_days=1`);
 const data = await response.json();
-let hourlyHTML = `<p style="text-align: center; margin-bottom:
-1rem;"><strong>📍 ${location.name}, ${location.country}</strong></p>`;
+let hourlyHTML = `<p style="text-align: center; margin-bottom:1rem;"><strong>📍 ${location.name}, ${location.country}</strong></p>`;
 hourlyHTML += '<div class="hourly-grid">';
 for (let i = 0; i < 24; i++) {
 const time = new Date(data.hourly.time[i]);
@@ -229,11 +207,7 @@ resultDiv.innerHTML = '<p class="loading">Loading...</p>';
 try {
 const location = await getCoordinates(cityName);
 
-const response = await fetch(`https://air-quality-api.open-
-meteo.com/v1/air-
-quality?latitude=${location.lat}&longitude=${location.lon}&current=pm10,pm2_5,car
-
-bon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone,european_aqi&timezone=auto`);
+const response = await fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${location.lat}&longitude=${location.lon}&current=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone,european_aqi&timezone=auto`);
 const data = await response.json();
 const current = data.current;
 const aqiLevels = {
