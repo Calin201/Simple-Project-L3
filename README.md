@@ -1,30 +1,37 @@
-# Simple Webpage
+# Universitatea „Ștefan cel Mare” din Suceava
 
-A clean and modern HTML/CSS webpage with a responsive design.
+O pagină web de prezentare realizată în HTML5 și CSS3, dedicată Universității „Ștefan cel Mare” din Suceava (USV), cu design responsiv și o paletă cromatică abstractă.
 
-## Features
+## Autor
 
-- Responsive navigation header
-- Three main sections (Home, About, Contact)
-- Fixed footer
-- Modern styling with hover effects
-- Clean typography and layout
+- **Nume:** Calancea Ioan
+- **Grupa:** 3111b
+- **Specializarea:** Calculatoare
 
-## Files
+## Funcționalități
 
-- `index.html` - Main HTML structure
-- `styles.css` - Stylesheet with all the styling
+- Antet cu titlul universității și meniu de navigare responsiv (`Acasă`, `Despre USV`, `Facultăți`, `Admitere`, `Contact`)
+- Secțiuni dedicate instituției, facultăților, admiterii și datelor de contact
+- Lista facultăților USV în stânga și emblema universității aliniată în partea dreaptă
+- Stil modern cu culori abstracte, efecte de hover și fonturi diferențiate (`Arial` pentru titluri și `Times New Roman` pentru restul textului)
+- Subsol cu informații de copyright
 
-## How to Use
+## Fișiere
 
-1. Open `index.html` in your web browser
-2. Navigate between sections using the header links
+- `index.html` - Structura HTML a paginii Universității „Ștefan cel Mare” din Suceava
+- `styles.css` - Fișierul CSS cu stilurile vizuale, layout-ul și regulile responsive
+- `README.md` - Documentația proiectului
 
-## Technologies
+## Mod de utilizare
+
+1. Deschide `index.html` într-un browser web (sau folosește Live Server în VS Code)
+2. Navighează între secțiuni folosind linkurile din meniul de sus
+
+## Tehnologii
 
 - HTML5
 - CSS3
 
 ---
 
-© 2025 My Simple Webpage
+© 2026 Universitatea „Ștefan cel Mare” din Suceava | Realizat de Calancea Ioan (3111b – Calculatoare)
