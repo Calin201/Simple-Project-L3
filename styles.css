@@ -66,3 +66,71 @@ nav a:hover { color: #ffbd72; }
   .search-box input, .search-box select { width: 100%; }
 }
 @media (max-width: 380px) { .categories { grid-template-columns: 1fr; } .header h1 { font-size: 23px; } }
+
+
+/* Tabel cu linkuri - design teracota */
+.recipe-links {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: #fff4e8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(164, 91, 43, 0.15);
+}
+
+.recipe-links th {
+  background: #a45b2b;
+  color: white;
+  padding: 17px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.recipe-links td {
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #e8cbb1;
+  color: #49372c;
+}
+
+.recipe-links tr:nth-child(even) {
+  background: #f9e3cb;
+}
+
+.recipe-links tr:hover {
+  background: #f2d1b3;
+  transition: 0.3s;
+}
+
+.recipe-links a {
+  display: inline-block;
+  background: #d77b35;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.recipe-links a:hover {
+  background: #92451f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .recipe-links {
+    font-size: 12px;
+  }
+
+  .recipe-links th,
+  .recipe-links td {
+    padding: 9px 5px;
+  }
+
+  .recipe-links a {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+}
