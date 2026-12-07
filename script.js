@@ -1,29 +1,39 @@
+const searchInput = document.getElementById("searchInput");
+const categoryFilter = document.getElementById("categoryFilter");
+const recipeCards = document.querySelectorAll(".recipe-card");
+const noResults = document.getElementById("noResults");
 
+function filterRecipes() {
+  const searchText = searchInput.value.toLowerCase().trim();
+  const selectedCategory = categoryFilter.value;
+  let visibleRecipes = 0;
 
-document.querySelector("h1").textContent = "Laboratorul 4 - DOM";
+  recipeCards.forEach(card => {
+    const recipeName = card.querySelector("h3").textContent.toLowerCase();
+    const recipeDescription = card.querySelector(".recipe-content > p").textContent.toLowerCase();
+    const recipeCategory = card.dataset.category;
 
-console.log("Laboratorul 4 functioneaza!");
+    const matchesSearch = recipeName.includes(searchText) || recipeDescription.includes(searchText);
+    const matchesCategory = selectedCategory === "toate" || recipeCategory === selectedCategory;
 
-function changeMessage() {
-    document.querySelector("h1").textContent =
-        "Creativitatea nu are limite!";
+    if (matchesSearch && matchesCategory) {
+      card.style.display = "block";
+      visibleRecipes++;
+    } else {
+      card.style.display = "none";
+    }
+  });
 
-    document.querySelector(".bottom-text p").textContent =
-        "Ai făcut primul pas spre dezvoltarea web dinamică!";
+  noResults.hidden = visibleRecipes !== 0;
 }
-let backgroundIndex = 0;
 
-function changeBackground() {
-   const backgrounds = [
-    "linear-gradient(135deg, #e8f5e9, #c8e6c9, #f1f8e9)",
-    "linear-gradient(135deg, #dcedc8, #a5d6a7, #e8f5e9)",
-    "linear-gradient(135deg, #b2dfdb, #80cbc4, #e0f2f1)",
-    "linear-gradient(135deg, #1b4332, #40916c, #95d5b2)",
-    "linear-gradient(135deg, #d8f3dc, #b7e4c7, #74c69d)",
-    "linear-gradient(135deg, #dbeafe, #bfdbfe, #dcfce7)"
-];
+searchInput.addEventListener("input", filterRecipes);
+categoryFilter.addEventListener("change", filterRecipes);
 
-    backgroundIndex = (backgroundIndex + 1) % backgrounds.length;
-
-    document.body.style.background = backgrounds[backgroundIndex];
-}
+document.querySelectorAll("[data-category-link]").forEach(link => {
+  link.addEventListener("click", function () {
+    categoryFilter.value = this.dataset.categoryLink;
+    searchInput.value = "";
+    filterRecipes();
+  });
+});
