@@ -21,6 +21,7 @@ O pagină web de prezentare realizată în HTML5 și CSS3, dedicată Universită
 - `index.html` - Structura HTML a paginii Universității „Ștefan cel Mare” din Suceava
 - `styles.css` - Fișierul CSS cu stilurile vizuale, layout-ul și regulile responsive
 - `README.md` - Documentația proiectului
+- project.js - Mobilitatea Proietului
 
 ## Mod de utilizare
 
@@ -31,6 +32,7 @@ O pagină web de prezentare realizată în HTML5 și CSS3, dedicată Universită
 
 - HTML5
 - CSS3
+- javascript
 
 ---
 
